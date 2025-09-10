@@ -1,0 +1,12 @@
+.button{
+    
+    margin:10px 0;
+    font-size: 20px;
+    width: 100%;
+    padding:10px 20px;
+    background: white;
+    border: 1px solid black;
+    .buttonInner{
+        color: black;
+    }
+}
